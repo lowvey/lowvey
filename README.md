@@ -77,8 +77,3 @@ I’m a Computer Science student focusing on Machine Learning.<br><br>
 
 ---
 
-<h3 align="center">🐍 Contribution Snake</h3>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/lowvey/lowvey/output/snake.svg" alt="snake animation"/>
-</div>
